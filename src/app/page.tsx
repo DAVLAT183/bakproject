@@ -16,7 +16,7 @@ const page = () => {
           <span>Suggestions</span>
           <span>Photos</span>
           <span>About Us</span>
-          <span>Contact Us</span>
+          <span>Contact US</span>
         </nav>
       </header>
 
